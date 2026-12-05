@@ -203,7 +203,7 @@ lit-summary/
 ├── SKILL.md
 ├── references/
 │   ├── structure_template.md   四大模块写法、正反例、学术化改写对照
-│   ├── project_profile.md      研究方向、起点文献及历史背景
+│   ├── project_profile.md      研究方向、起点文献硬数据、现状
 │   └── example_data.json       可直接套用的 JSON 骨架
 └── scripts/
     ├── generate_docx.py        通用 Word 排版引擎（与 /summary 同一份）

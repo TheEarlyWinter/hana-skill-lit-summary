@@ -70,7 +70,7 @@ pip install python-docx pymupdf
 
 本仓库是作者自用环境的原样备份，直接拿来用需要注意：
 
-1. **`references/project_profile.md`** 记录作者的研究背景。移植时替换成你当前的大方向和起点文献；已有样品和条件仅作背景，不是第四部分必填项。
+1. **`references/project_profile.md`** 记录作者的研究背景，只有三块：方向、起点文献硬数据、现状。移植时替换成你自己的大方向和起点文献；硬数据可留作对比基准，现状部分写你手头真实的进度与卡点。
 2. **`SKILL.md` 与 `scripts/ledger.py` 里的路径**是按作者本机写的（Windows 下的绝对路径、`Desktop/OH-WorkSpace` 工作区）。换机器时改成你自己的目录，`python` 也建议换成本机解释器完整路径：Windows 应用商店的 `python` 占位程序会让命令返回退出码 9009。
 
 ## 目录结构
@@ -80,7 +80,7 @@ lit-summary/
 ├── SKILL.md                        技能说明与工作流
 ├── references/
 │   ├── structure_template.md       四大模块写法、正反例、学术化改写对照
-│   ├── project_profile.md          课题背景（作者自用版本，请自行替换）
+│   ├── project_profile.md          研究方向、起点文献硬数据与现状（请自行替换）
 │   └── example_data.json           可直接套用的 Word 生成 JSON 骨架
 └── scripts/
     ├── generate_docx.py            通用 Word 排版引擎
