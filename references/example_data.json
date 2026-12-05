@@ -54,30 +54,12 @@
       ]
     },
     {
-      "title": "四、可借鉴到本课题",
+      "title": "四、对我的研究方向有什么启发？",
       "level": 1,
       "content": [
-        {"type": "paragraph", "text": "以下两点可直接迁移。"}
-      ]
-    },
-    {
-      "title": "可借鉴点1：<一句话>",
-      "level": 3,
-      "content": [
-        {"type": "paragraph", "text": "用在　：<本课题哪个样品体系或实验环节>。"},
-        {"type": "paragraph", "text": "解决　：<当前的具体困难，指到现象>。"},
-        {"type": "paragraph", "text": "做法　：<投料、条件、观察指标、时间点>。"},
-        {"type": "paragraph", "text": "性质　：可直接照搬 / 需改造 / 仅作思路参考。"}
-      ]
-    },
-    {
-      "title": "可借鉴点2：<一句话>",
-      "level": 3,
-      "content": [
-        {"type": "paragraph", "text": "用在　：<…>。"},
-        {"type": "paragraph", "text": "解决　：<…>。"},
-        {"type": "paragraph", "text": "做法　：<…>。"},
-        {"type": "paragraph", "text": "性质　：<…>。"}
+        {"type": "paragraph", "text": "想借哪一点：<一句话；前文写过就引用，不重述>。"},
+        {"type": "paragraph", "text": "它能帮我判断什么：<影响哪个研究选择；起点文献未读则标待对照>。"},
+        {"type": "paragraph", "text": "下一步怎么验证：<一个最小动作；什么结果继续，什么结果暂缓>。"}
       ]
     },
     {
